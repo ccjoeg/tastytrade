@@ -233,7 +233,7 @@ class StreamerDisconnect(Exception):
     server-requested reconnects (code 1012) from network failures.
     """
 
-    def __init__(self, code=None, reason=''):
+    def __init__(self, code: int | None = None, reason: str = ''):
         self.code = code
         self.reason = reason
         super().__init__(f"code={code}, reason={reason}")
